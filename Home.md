@@ -12,11 +12,13 @@ Here I will document my findings along with circuit diagrams, arduino sketch cod
 1. Reuse existing foot switch circuitry with Arduino - **Committed - 26/02/2024**
 2. Wire up MIDI port and send signals to PC - **Committed - 26/02/2024**
 3. Have MIDI signals, *reliably*, interpreted by BOSS RC505 - **Committed - 27/02/2024**
-4. 3D Model and print parts to install Aduino and ports in the existing case *with minimal case modification*
+4. 3D Model and print parts to install Arduino and ports in the existing case *with minimal case modification*  - **Committed - 27/02/2024**
 5. Reuse original LED segment display board to show which switch has been pressed / CC sent
 7. Add software switch to switch between RC505 style signals and more standard signals
 8. Add hardware switch to replace soft switch for 505/Standard signals
-9. Add Ethernet shield and a web configuration UI
+--- Everything from here is a stretch goal ---
+9. Use LCD display (1602A  that I already have lying around) in place of original LEDs
+10. Add Ethernet and a web configuration UI
 
 # Hardware Choice
 
