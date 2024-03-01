@@ -16,7 +16,6 @@ Here I will document my findings along with circuit diagrams, arduino sketch cod
 5. Reuse original LED segment display board to show which switch has been pressed / CC sent
 7. Add software switch to switch between RC505 style signals and more standard signals
 8. Add hardware switch to replace soft switch for 505/Standard signals
---- Everything from here is a stretch goal ---
 9. Use LCD display (1602A  that I already have lying around) in place of original LEDs
 10. Add Ethernet and a web configuration UI
 
